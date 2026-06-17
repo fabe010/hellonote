@@ -1,0 +1,12 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+    # NDK sysroot — adjust path to your NDK installation
+    # Example: C:/Users/<you>/AppData/Local/Android/Sdk/ndk/27.2.12479018
+    # - --sysroot=<NDK_PATH>/toolchains/llvm/prebuilt/windows-x86_64/sysroot
+    # - -I<NDK_PATH>/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include
+    # - -I<NDK_PATH>/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/aarch64-linux-android
+  Remove:
+    - -mthumb
+Diagnostics:
+  UnusedIncludes: None

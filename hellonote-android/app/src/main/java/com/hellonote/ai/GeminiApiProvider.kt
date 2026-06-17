@@ -19,8 +19,13 @@ class GeminiApiProvider {
 
     val isConfigured: Boolean get() = BuildConfig.GEMINI_API_KEY.isNotBlank()
 
-    suspend fun generate(prompt: String): List<String> {
+    // Raw response — let NativeProcessor parse bullets
+    suspend fun generateRaw(prompt: String): String {
         val response = model.generateContent(prompt)
-        return PromptBuilder.parseBullets(response.text ?: "")
+        return response.text ?: ""
+    }
+
+    suspend fun generate(prompt: String): List<String> {
+        return PromptBuilder.parseBullets(generateRaw(prompt))
     }
 }

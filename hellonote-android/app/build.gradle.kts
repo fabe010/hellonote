@@ -19,6 +19,20 @@ android {
         // Gemini API key from local.properties — never hardcode
         val geminiApiKey: String = project.findProperty("GEMINI_API_KEY") as String? ?: ""
         buildConfigField("String", "GEMINI_API_KEY", "\"$geminiApiKey\"")
+
+        externalNativeBuild {
+            cmake {
+                cppFlags += "-std=c++17 -O2 -fvisibility=hidden"
+                abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64")
+            }
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path = file("CMakeLists.txt")
+            version = "3.22.1"
+        }
     }
 
     buildTypes {
