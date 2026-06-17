@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HelloNote</string>
+    <string name="tile_label">HelloNote</string>
+    <string name="tile_description">Show/hide the HelloNote cheat sheet overlay</string>
+    <string name="notif_channel_name">HelloNote Service</string>
+    <string name="notif_ready">Ready — copy text to generate cheat sheet</string>
+    <string name="notif_paused">Paused</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+</resources>

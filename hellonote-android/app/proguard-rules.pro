@@ -1,0 +1,3 @@
+-keep class com.hellonote.data.** { *; }
+-keepclassmembers class com.hellonote.data.** { *; }
+-dontwarn com.google.ai.client.generativeai.**
